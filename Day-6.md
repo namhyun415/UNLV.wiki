@@ -9,10 +9,10 @@ All raw signals were preprocessed with smoothing and noise filtering before bein
 <p data-start="567" data-end="599"><strong data-start="567" data-end="599">Collected Files (5 Classes):</strong></p>
 <ul data-start="600" data-end="823">
 <li data-start="600" data-end="646">
-<p data-start="602" data-end="646"><code data-start="602" data-end="610">SP.csv</code> : Static posture (SP) motion data</p>
+<p data-start="602" data-end="646"><code data-start="602" data-end="610">SP.csv</code> : Shoulder Press</p>
 </li>
 <li data-start="647" data-end="697">
-<p data-start="649" data-end="697"><code data-start="649" data-end="658">SRR.csv</code> : Short repetitive motion (SRR) data</p>
+<p data-start="649" data-end="697"><code data-start="649" data-end="658">SLR.csv</code> : Side Lateral Raise</p>
 </li>
 <li data-start="698" data-end="737">
 <p data-start="700" data-end="737"><code data-start="700" data-end="709">run.csv</code> : Running motion IMU data</p>
